@@ -15,7 +15,7 @@ export default function HomeLayout({
           <main className="flex-1">{children}</main>
         </SidebarComponent>
 
-        <main className="flex-1">{children}</main>
+        {/* <main className="flex-1">{children}</main> */}
       </div>
     </ProtectedRoute>
   );
